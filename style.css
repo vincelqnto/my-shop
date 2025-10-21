@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.mojomox.com/your-font-family.css");
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+     font-family: 'Poppins', sans-serif;
+     transition: 0.15s;
+}
+
+:root{
+
+    --item-color: #486931c7;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+.site-nav{
+    width: 100%;
+    background: #fff;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+    position: sticky;
+    top: 0;
+    z-index: 200;
+}
+
+.site-nav .nav-inner{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+}
+
+.brand{
+    font-weight: 700;
+    color: #222;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.nav-links{
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a{
+    color: #fff;
+    background: var(--item-color);
+    padding: 10px 14px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav-links li a:hover,
+.nav-links li a:focus{
+    background: #365022;
+}
+
+.nav-toggle{
+    display: none; /* hidden on desktop */
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: #222;
+    cursor: pointer;
+}
+
+.nav-toggle i{
+    font-size: 1.4rem;
+    transition: transform 180ms ease;
+}
+
+.nav-toggle .fa-xmark{
+    color: #222;
+}
+
+
+/* the list that holds the nav items */
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    align-items: center;
+    list-style: none;
+    /* background-color: var(--item-color); */
+    padding: 15px 22px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    width: min(450px, 100%); 
+}
+
+nav li a{
+    text-decoration: none;
+    color: #fff;
+}
+ nav > i{
+   visibility: hidden;
+}
+
+/* HERO SECTION */
+.hero-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 60px 80px 80px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-left{
+    padding-right: 20px;
+}
+
+.hero-title{
+    font-size: clamp(2.5rem, 4vw, 3rem);
+    line-height: 1.05;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.hero-title span{
+    color: var(--item-color);
+    display: inline-block;
+    font-weight: 700;
+}
+
+.hero-sub{
+    margin-bottom: 18px;
+    color: #333;
+    font-weight: 500;
+}
+
+.p-info{
+    max-width: 520px;
+    color: #444;
+    margin-bottom: 26px;
+   font-size: clamp(0.7rem, 2vw, 1.5rem);
+}
+
+
+.btn{
+    background-color: var(--item-color);
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    padding: clamp(0.5rem, 1vw, 0.8rem) clamp(1rem, 2vw, 1.5rem);
+    border-radius: clamp(0.3rem, 1vw, 0.6rem);
+    text-decoration: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-container{
+    width: 450px;
+    height: auto;
+    transform: scaleX(-1);
+}
+
+.img-container img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.hero-section{
+    letter-spacing: 0.5px;
+   
+}
+.hero-section span{
+    color: var(--item-color);
+}
+
+
+.hero-section .p-info{
+    max-width: 450px;
+    text-align: justify;
+}
+
+
+/* PRODUCT SECTION */
+
+.product-section{
+    /* use symmetric horizontal padding so content centers correctly */
+    padding: 60px 20px 80px 20px;
+    text-align: center;
+}
+
+.product-title{
+    color: var(--item-color);
+    text-align: center;
+    display: inline-block;
+    font-weight: 700;
+    
+}
+
+
+/* products display / styles */
+
+#product-container{
+    display: grid;
+    /* auto-fit will create as many columns as fit, each at least 250px wide */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    justify-content: center; /* center the grid tracks when there is extra space */
+    justify-items: center; /* center each card inside its grid cell */
+    width: min(1100px, 100%); /* cap width to keep content centered on large screens */
+    margin: 80px auto 0; /* top margin and horizontally centered */
+    padding: 0 20px; /* small side padding on small screens */
+}
+
+.product-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 320px; /* constrain card width so single-column cards are centered */
+    width: 100%;
+    height: 350px;
+    padding: 10px 10px 30px 10px;
+    box-sizing: border-box;
+    background-color: #fff;
+   box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px;
+}
+
+.product-card img{
+    width: 150px;
+    height: auto;
+}
+
+.product-price{
+    color: var(--item-color);
+}
+
+.product-btn{
+    width: 150px;
+    padding: 10px 15px;
+    background-color: var(--item-color);
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+.product-btn:hover{
+    background-color: #364d26c7;
+}
+
+/* image wrapper for hover-visible view button */
+.img-wrap{
+    position: relative;
+    display: inline-block;
+}
+
+.viewContainer{
+    position: absolute;
+    inset: 0; /* top:0; right:0; bottom:0; left:0 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none; /* allow clicks to pass through when button hidden */
+}
+
+.viewBtn{
+    pointer-events: auto;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 180ms ease, transform 180ms ease;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.img-wrap:hover .viewBtn,
+.img-wrap:focus-within .viewBtn{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* modal styles */
+.modal{
+    position: fixed;
+    inset: 0;
+    display: none; /* shown via JS */
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+}
+
+.modal-content{
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 90vw;
+    max-height: 90vh;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.modal-content img{
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+}
+
+.modal .close{
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    font-size: 28px;
+    color: #333;
+    cursor: pointer;
+}
+
+/* reponsive */
+
+@media (max-width: 990px){
+    .img-container{
+        display: none;
+    }
+    .hero-section{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* .hero-info{
+        width: 350px;
+    } */
+}
+
+@media (max-width: 800px){
+
+    #product-container{
+          grid-template-columns: 1fr ;
+          place-items: center;
+          width: 100%;
+    }
+    /* mobile nav: show toggle and hide links until opened */
+    .nav-toggle{ display: block; }
+    .nav-links{
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 64px;
+        background: #fff;
+        color: #222;
+        display: none; /* will be toggled by JS */
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px 26px;
+        border-radius: 10px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        min-width: 180px;
+        align-items: center;
+    }
+
+    .nav-links.show{
+        display: flex;
+    }
+
+    /* mobile pill style like the design */
+    .nav-links li a{
+        background: var(--item-color);
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 999px;
+        display: inline-block;
+        width: 130px;
+        text-align: center;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+    }
+
+    /* make the brand and toggle sit above the dropdown */
+    .site-nav .nav-inner{ position: relative; }
+
+    .hero-section{
+        height: 100vh;
+        text-align: center;
+        margin: -50px 0 0 50px;
+        
+    }
+    
+
+}
+
+@media (max-width: 480px){
+    
+    .product-section{
+        height: 100vh;
+    }
+
+    #product-container{
+       
+        place-items: center;
+    }
+
+    .product-title{
+       text-align: center;
+    }
+
+}
+
+

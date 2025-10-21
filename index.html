@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    
+    <!-- icons -->
+     <!-- Font Awesome CDN -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+
+
+</head>
+<body>
+
+
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="#" class="brand">Oak & Ember</a>
+
+            <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Home</a></li>
+                <li><a href="#product-section">Products</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+   <div class="hero-section">
+        <div class="hero-left">
+            <div class="hero-info">
+                <h1 class="hero-title">Welcome to<br>
+                    <span>Oak & Ember Furniture</span>
+                </h1>
+                <p class="hero-sub">Beautiful Furniture, Built to Last</p>
+            </div>
+
+            <p class="p-info">Elevate your home with timeless design, natural materials,
+                and craftsmanship you can feel. From cozy sofas to smart storage,
+                our curated collections are made to fit your style and your life.</p>
+
+            <a href="#product-section" class="btn">Shop now</a>
+        </div>
+
+        <div class="hero-right">
+            <div class="img-container">
+                <img src="landingpage.png" alt="Chair">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<div class="product-section" id="product-section">
+    <h1 class="product-title">Our Products</h1>
+
+    <!-- PRODUCTS WILL DISPLAY HERE -->
+     <div id="product-container"></div>
+
+     <!-- img modal -->
+    <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <img id="modalImg" src="" alt="">
+                <p id="modalName"></p>
+                <p id="modalPrice"></p>
+            </div>
+    </div>
+    </div>
+
+
+
+<script src="app.js"></script>
+    
+</body>
+</html>
